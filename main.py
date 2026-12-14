@@ -2,7 +2,7 @@ import timer
 
 
 def main():
-    timer.Timer(81920*60)
+    timer.Timer(20, weird=True)
 
 if __name__ == "__main__":
     main()
